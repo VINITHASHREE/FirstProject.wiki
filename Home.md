@@ -39,6 +39,7 @@ This project is about Online shopping for buying products through online using t
 ##Spring Security:##
      It provides Authentication and Authorization service.
 
+![GitHub Logo](/images/logo.png)
 
 
 
