@@ -19,6 +19,18 @@ This project is about Online shopping for buying products through online using t
 ##DATABASE##
 * H2-Database
 
+##TWO MODULES:##
+###ADMIN###
+###USER###
+
+##ADMIN##
+* Category Management
+* Product Management
+* Supplier Management
+* Cart Management 
+
+
+
 
 
      
