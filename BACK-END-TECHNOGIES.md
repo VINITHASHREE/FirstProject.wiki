@@ -19,3 +19,8 @@
 
 ##H2 Database:##
 * H2 is a relational database management system written in Java. It can be embedded in Java applications or run in the client-server mode. The disk footprint (size of the jar file) is about 1.5 MB.
+
+##Features:##
+* Very fast, open source, JDBC API
+* Embedded and server modes; in-memory databases
+* Browser based Console application
