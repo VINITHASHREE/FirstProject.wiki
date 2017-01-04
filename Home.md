@@ -42,7 +42,7 @@ https://github.com/VINITHASHREE/FirstProject/blob/master/shopping/src/main/webap
 * Shipping Address
 * Card Payment
 * Product Shipped
-![Admin](https://github.com/VINITHASHREE/FirstProject/blob/master/shopping/src/main/webapp/WEB-INF/resources/images/Screenshot%20(23).png)
+![USER](https://github.com/VINITHASHREE/FirstProject/blob/master/shopping/src/main/webapp/WEB-INF/resources/images/Screenshot%20(23).png)
 
 
 
