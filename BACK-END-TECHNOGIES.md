@@ -1,0 +1,20 @@
+#Hibernate Framework:#
+
+##HibernateConfiguration:##
+
+* Hibernate is a high-performance Object/Relational persistence and query service which is licensed under the open source. * Hibernate not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
+
+
+##Object-Relational Mapping(ORM):##
+* Hibernate is an Object-Relational Mapping(ORM) solution for JAVA and it raised as an open source persistent framework. It is a powerful, high performance Object-Relational Persistence and Query service for any Java Application.
+
+
+##Hibernate Advantages:##
+* Hibernate takes care of mapping Java classes to database tables using XML files and without writing any line of code.
+* Provides simple APIs for storing and retrieving Java objects directly to and from the database.
+* If there is change in Database or in any table then the only need to change XML file properties.
+* Abstract away the unfamiliar SQL types and provide us to work around familiar Java Objects.
+* Manipulates Complex associations of objects of your database.
+* Provides Simple querying of data.
+
+H2 Database:
